@@ -1,0 +1,21 @@
+# Competition data must not be uploaded (see README: Data and licence)
+*.jpg
+*.jpeg
+*.JPG
+*.npz
+*.npy
+*.h5
+*.html
+Training_labels*.csv
+sample_submission*.csv
+data/
+input/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+plotly
+opencv-python
+pillow
+scikit-learn
+scikit-image
+scipy
+networkx
+ipywidgets
+tensorflow
